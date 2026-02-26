@@ -1,0 +1,5 @@
+{
+  "name": "KeyPulse - Real-time Key Visualizer",
+  "description": "A high-performance keyboard input visualizer and analyzer. Detects simultaneous key presses, tracks typing history, and provides AI-powered insights into your typing patterns using Gemini.",
+  "requestFramePermissions": []
+}
